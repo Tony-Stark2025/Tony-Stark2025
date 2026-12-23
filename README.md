@@ -7,8 +7,8 @@ I build fast, zero-egress MIT security tools grounded in empirical scans of real
 ## Active Tools (`github.com/gaussian-labs`)
 
 - **[Piton](https://github.com/gaussian-labs/piton)** ([gaussianlabs.dev/piton](https://www.gaussianlabs.dev/piton) · [PyPI `piton-cli`](https://pypi.org/project/piton-cli/)) — Offline static scanner (`v0.5.6`) for agentic `.github/workflows` write paths, repo-open RCE hooks (`.claude/settings.json`, `.vscode/tasks.json`, `.mcp.json`), and split-hash MCP lockfiles (`2` runtime deps, zero cloud egress).
-- **[rls-check](https://github.com/gaussian-labs/rls-check)** ([gaussianlabs.dev/rls-check](https://www.gaussianlabs.dev/rls-check)) — Sub-second PGlite WASM borrow checker (`v0.2.0`) for Postgres and Supabase Row-Level Security with a Claude Code `PostToolUse` hook and SARIF output (`npx github:gaussian-labs/rls-check`).
-- **[piton-gateway](https://github.com/gaussian-labs/piton-gateway)** — 7.6 MB single-binary Go reverse proxy (`v0.2.0`) for LLM spend caps, doom-loop circuit breaking, zero-data-retention log scrubbing, and secretless egress.
+- **[rls-check](https://github.com/gaussian-labs/rls-check)** ([gaussianlabs.dev/rls-check](https://www.gaussianlabs.dev/rls-check)) — Sub-second PGlite WASM borrow checker (`v0.4.2`) for Postgres and Supabase Row-Level Security with a Claude Code `PostToolUse` hook and SARIF output (`npx rls-check-cli`).
+- **[piton-gateway](https://github.com/gaussian-labs/piton-gateway)** — ~8 MB single-binary Go reverse proxy (`v0.2.0`) for LLM spend caps, doom-loop circuit breaking, zero-data-retention log scrubbing, and secretless egress.
 
 ## Empirical Studies
 
